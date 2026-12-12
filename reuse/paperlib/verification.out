@@ -1,0 +1,17 @@
+Checked 3188 upstream declarations; 865 have a separate name.
+AbcLFunctions.PaperLibBridge.paper_theorem1_3 (hW : WatkinsLowerAboveThree forms) (hBSD : forms.Hypothesis11)
+  (hLin : Hypothesis12 forms.paperDoubleDirichlet) : AbcConjecture
+'AbcLFunctions.PaperLibBridge.forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperLibPinned._private.PaperLib.NumberTheory.ModularityLifting.HilbertEllipticModularity.0.PaperLib.HilbertModular.exists_finset_j_not_isStronglyHilbertModular_of_isTotallyReal.megatheoremAx]
+'AbcLFunctions.PaperLibBridge.paper_theorem3_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperLibPinned._private.PaperLib.NumberTheory.ModularityLifting.HilbertEllipticModularity.0.PaperLib.HilbertModular.exists_finset_j_not_isStronglyHilbertModular_of_isTotallyReal.megatheoremAx]
+'AbcLFunctions.PaperLibBridge.paper_theorem1_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperLibPinned._private.PaperLib.NumberTheory.ModularityLifting.HilbertEllipticModularity.0.PaperLib.HilbertModular.exists_finset_j_not_isStronglyHilbertModular_of_isTotallyReal.megatheoremAx]
+replaying PaperModularity
+Lean default kernel accepts the solution

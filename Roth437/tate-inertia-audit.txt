@@ -1,0 +1,31 @@
+Lean 4.37.0-rc1
+TauCeti 7b3756870dafe2595ad49afcfcfc998c7cd47c2f
+lake build TateInertia
+✔ [11771/11773] Built TateInertia (5.8s)
+Build completed successfully (11773 jobs).
+lake env lean -j 1 -DwarningAsError=true AuditTateInertia.lean
+'WeierstrassCurve.twist_tate_trivial_iff_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeierstrassCurve.minimal_twist_good_iff_inertia_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeierstrassCurve.exists_smul_twist_eq_completedSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeierstrassCurve.completedSquare_good_iff_inertia_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.exists_inertia_quadraticCharacter_ne_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.inertia_quadraticCharacter_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeierstrassCurve.completedSquare_good_of_scalar_inertia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.not_isUnramified_of_square_uniformizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeierstrassCurve.uniformizer_completedSquare_good_of_scalar_inertia' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeierstrassCurve.exists_continuous_character_of_sign_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeierstrassCurve.uniformizer_completedSquare_good_of_inertia_signs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeierstrassCurve.binarySymmetricSquare' depends on axioms: [propext, Quot.sound]
+'WeierstrassCurve.tateModuleBasisAtPlace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeierstrassCurve.uniformizer_completedSquare_good_of_symmetricSquare_inertia' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeierstrassCurve.symmetricSquareFixedSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeierstrassCurve.symmetricSquareTameConductorExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeierstrassCurve.uniformizer_completedSquare_good_of_tame_conductor_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,1276 @@
+⚠ [8301/8487] Replayed TauCeti.RingTheory.DedekindDomain.LocalizationAtPrime
+warning: reuse/TauCeti/TauCeti/RingTheory/DedekindDomain/LocalizationAtPrime.lean:8:0: 'Mathlib.RingTheory.DedekindDomain.AdicValuation' has been deprecated: please replace this import by
+
+import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.RingTheory.DedekindDomain.AdicValuation.Valuation
+⚠ [8347/8487] Replayed TauCeti.RingTheory.DedekindDomain.Factorization
+warning: reuse/TauCeti/TauCeti/RingTheory/DedekindDomain/Factorization.lean:9:0: 'Mathlib.RingTheory.DedekindDomain.AdicValuation' has been deprecated: please replace this import by
+
+import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.RingTheory.DedekindDomain.AdicValuation.Valuation
+warning: reuse/TauCeti/TauCeti/RingTheory/DedekindDomain/Factorization.lean:148:6: `FractionalIdeal.count_coe` has been deprecated: Use `FractionalIdeal.count_coeIdeal` instead
+
+Hint: Replace the deprecated name:
+  FractionalIdeal.count_coeI̲d̲e̲a̲l̲
+warning: reuse/TauCeti/TauCeti/RingTheory/DedekindDomain/Factorization.lean:243:54: `FractionalIdeal.count_coe` has been deprecated: Use `FractionalIdeal.count_coeIdeal` instead
+
+Hint: Replace the deprecated name:
+  count_coeI̲d̲e̲a̲l̲
+ℹ [8417/8487] Replayed FreyTateBridge
+info: reuse/FreyTateBridge.lean:789:0: 'AbcLFunctions.curveAlgorithmicConductor_dvd_leastIntegralDiscriminant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: reuse/FreyTateBridge.lean:790:0: 'AbcLFunctions.incompleteLSeries_frey_eq_jacobi_of_tateComparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: reuse/FreyTateBridge.lean:791:0: 'AbcLFunctions.FreyEstimates.of_tateComparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8443/8487] Replayed CanonicalReductionBridge
+info: reuse/CanonicalReductionBridge.lean:225:0: 'AbcLFunctions.rationalPlace_reductionData_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: reuse/CanonicalReductionBridge.lean:226:0: 'AbcLFunctions.rationalPlace_algorithmicOggExponent_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: reuse/CanonicalReductionBridge.lean:227:0: 'AbcLFunctions.rationalPlaceGoodAt_iff_not_dvd_curveAlgorithmicConductor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: reuse/CanonicalReductionBridge.lean:228:0: 'AbcLFunctions.incompleteLSeries_eq_jacobi_of_algorithmicConductor_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [8621/9039] Replayed TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+warning: reuse/TauCeti/TauCeti/RingTheory/DedekindDomain/AdicValuation/Completion.lean:10:0: 'Mathlib.RingTheory.DedekindDomain.AdicValuation' has been deprecated: please replace this import by
+
+import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.RingTheory.DedekindDomain.AdicValuation.Valuation
+⚠ [8661/9039] Replayed TauCeti.LinearAlgebra.Eigenspace.Separation
+warning: reuse/TauCetiLFunction/TauCeti/LinearAlgebra/Eigenspace/Separation.lean:49:6: `Module.End.coe_pow` has been deprecated: Use `FunLike.coe_pow_eq_iterate` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : Type u_2} [inst : FunLike F α α] [inst_1 : NPow F] [IsNPowApplyEqIterate F] (f : F) (n : ℕ),
+    ⇑(f ^ n) = (⇑f)^[n]
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (f : End R M)
+    (n : ℕ), ⇑(f ^ n) = (⇑f)^[n]
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.coe_pow` to `FunLike.coe_pow_eq_iterate x`).
+⚠ [8803/9039] Replayed TauCeti.NumberTheory.ModularForms.Basic
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/Basic.lean:493:13: This simp argument is unused:
+  RingHom.mapMatrix_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.map_apply, he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8813/9039] Replayed TauCeti.Data.ZMod.Units
+warning: reuse/TauCetiLFunction/TauCeti/Data/ZMod/Units.lean:71:3: `ZMod.coe_int_isUnit_iff_isCoprime` has been deprecated: Use `ZMod.isUnit_intCast_iff_isCoprime` instead
+
+Hint: Replace the deprecated name:
+  Z̵M̵o̵d̵.̵c̵o̵e̵_̵i̵n̵t̵_̵i̵s̵U̵n̵i̵t̵_̵i̵f̵f̵_̵i̵s̵C̵o̵p̵r̵i̵m̵e̵Z̲M̲o̲d̲.̲i̲s̲U̲n̲i̲t̲_̲i̲n̲t̲C̲a̲s̲t̲_̲i̲f̲f̲_̲i̲s̲C̲o̲p̲r̲i̲m̲e̲
+warning: reuse/TauCetiLFunction/TauCeti/Data/ZMod/Units.lean:77:9: `ZMod.coe_int_isUnit_iff_isCoprime` has been deprecated: Use `ZMod.isUnit_intCast_iff_isCoprime` instead
+
+Hint: Replace the deprecated name:
+  Z̵M̵o̵d̵.̵c̵o̵e̵_̵i̵n̵t̵_̵i̵s̵U̵n̵i̵t̵_̵i̵f̵f̵_̵i̵s̵C̵o̵p̵r̵i̵m̵e̵i̲s̲U̲n̲i̲t̲_̲i̲n̲t̲C̲a̲s̲t̲_̲i̲f̲f̲_̲i̲s̲C̲o̲p̲r̲i̲m̲e̲
+warning: reuse/TauCetiLFunction/TauCeti/Data/ZMod/Units.lean:133:8: `ZMod.coe_int_isUnit_iff_isCoprime` has been deprecated: Use `ZMod.isUnit_intCast_iff_isCoprime` instead
+
+Hint: Replace the deprecated name:
+  Z̵M̵o̵d̵.̵c̵o̵e̵_̵i̵n̵t̵_̵i̵s̵U̵n̵i̵t̵_̵i̵f̵f̵_̵i̵s̵C̵o̵p̵r̵i̵m̵e̵Z̲M̲o̲d̲.̲i̲s̲U̲n̲i̲t̲_̲i̲n̲t̲C̲a̲s̲t̲_̲i̲f̲f̲_̲i̲s̲C̲o̲p̲r̲i̲m̲e̲
+⚠ [8815/9039] Replayed TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+warning: reuse/TauCetiLFunction/TauCeti/LinearAlgebra/Matrix/SpecialLinearGroup/Basic.lean:116:4: This simp argument is unused:
+  RingHom.mapMatrix_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [coe_GL_coe_matrix, map_apply_coe, GeneralLinearGroup.map_apply, Matrix.map_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: reuse/TauCetiLFunction/TauCeti/LinearAlgebra/Matrix/SpecialLinearGroup/Basic.lean:442:28: This simp argument is unused:
+  RingHom.mapMatrix_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_apply_coe, Matrix.map_apply, Int.coe_castRingHom, transvection_coe]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: reuse/TauCetiLFunction/TauCeti/LinearAlgebra/Matrix/SpecialLinearGroup/Basic.lean:457:30: This simp argument is unused:
+  RingHom.mapMatrix_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_apply_coe, Matrix.map_apply, Int.coe_castRingHom]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8819/9039] Replayed TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Basic.lean:717:54: This simp argument is unused:
+  RingHom.mapMatrix_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.SpecialLinearGroup.map_apply_coe, Matrix.map_apply, Matrix.SpecialLinearGroup.coe_one,
+    Int.coe_castRingHom] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8829/9039] Replayed TauCeti.NumberTheory.HeckeRing.GLn.Basic
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/HeckeRing/GLn/Basic.lean:122:4: This simp argument is unused:
+  RingHom.mapMatrix_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [GeneralLinearGroup.coe_mul, mapGL_coe_matrix, map_apply_coe, algebraMap_int_eq,
+    Int.coe_castRingHom, hA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8935/9039] Replayed SeveralComplexVariables.CauchySeries
+warning: reuse/lean-SCV/SeveralComplexVariables/CauchySeries.lean:648:32: `edist_eq_enorm_sub` has been deprecated: Use `eDist_eq_eNorm_sub` instead
+
+Hint: Replace the deprecated name:
+  e̵d̵i̵s̵t̵_̵e̵q̵_̵e̵n̵o̵r̵m̵_̵s̵u̵b̵e̲D̲i̲s̲t̲_̲e̲q̲_̲e̲N̲o̲r̲m̲_̲s̲u̲b̲
+warning: reuse/lean-SCV/SeveralComplexVariables/CauchySeries.lean:648:62: `enorm_lt_coe` has been deprecated: Use `eNorm_lt_coe` instead
+
+Hint: Replace the deprecated name:
+  en̵N̲orm_lt_coe
+ℹ [9135/9619] Replayed EllipticTwistGrowthBridge
+info: reuse/EllipticTwistGrowthBridge.lean:626:0: 'AbcLFunctions.norm_frickeEigenvalue_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: reuse/EllipticTwistGrowthBridge.lean:627:0: 'AbcLFunctions.RationalFrickeForms.compact_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: reuse/EllipticTwistGrowthBridge.lean:628:0: 'AbcLFunctions.RationalFrickeForms.incomplete_compact_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: reuse/EllipticTwistGrowthBridge.lean:629:0: 'AbcLFunctions.FirstMomentInputs.ofFrickeForms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: reuse/EllipticTwistGrowthBridge.lean:630:0: 'AbcLFunctions.RationalFrickeForms.rationalCompletedTwist_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: reuse/EllipticTwistGrowthBridge.lean:631:0: 'AbcLFunctions.RationalFrickeForms.term_reflectA' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: reuse/EllipticTwistGrowthBridge.lean:632:0: 'AbcLFunctions.RationalFrickeForms.full_lFunction_vertical_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: reuse/EllipticTwistGrowthBridge.lean:633:0: 'AbcLFunctions.RationalFrickeForms.incomplete_vertical_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: reuse/EllipticTwistGrowthBridge.lean:634:0: 'AbcLFunctions.RationalFrickeForms.ellipticColumn_analytic_and_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: reuse/EllipticTwistGrowthBridge.lean:635:0: 'AbcLFunctions.RationalFrickeForms.ellipticColumn_class_reflectA_germ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: reuse/EllipticTwistGrowthBridge.lean:636:0: 'AbcLFunctions.RationalFrickeForms.ellipticSector_analytic_and_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: reuse/EllipticTwistGrowthBridge.lean:637:0: 'AbcLFunctions.RationalFrickeForms.ellipticSector_reflectA_germ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [9169/9619] Replayed TauCeti.NumberTheory.ModularForms.Degeneracy
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/Degeneracy.lean:644:5: `ZMod.coe_int_isUnit_iff_isCoprime` has been deprecated: Use `ZMod.isUnit_intCast_iff_isCoprime` instead
+
+Hint: Replace the deprecated name:
+  Z̵M̵o̵d̵.̵c̵o̵e̵_̵i̵n̵t̵_̵i̵s̵U̵n̵i̵t̵_̵i̵f̵f̵_̵i̵s̵C̵o̵p̵r̵i̵m̵e̵Z̲M̲o̲d̲.̲i̲s̲U̲n̲i̲t̲_̲i̲n̲t̲C̲a̲s̲t̲_̲i̲f̲f̲_̲i̲s̲C̲o̲p̲r̲i̲m̲e̲
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/Degeneracy.lean:659:17: This simp argument is unused:
+  Matrix.SpecialLinearGroup.coe_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hγ, Matrix.mul_fin_two, Matrix.of_apply, Matrix.cons_val_zero, Matrix.cons_val_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9173/9619] Replayed TauCeti.Analysis.Complex.UpperHalfPlane.Measure
+warning: reuse/TauCetiLFunction/TauCeti/Analysis/Complex/UpperHalfPlane/Measure.lean:106:31: `Real.nnnorm_of_nonneg` has been deprecated: Use `Real.nnNorm_of_nonneg` instead
+
+Hint: Replace the deprecated name:
+  Real.nnn̵N̲orm_of_nonneg
+⚠ [9179/9619] Replayed TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
+warning: reuse/TauCetiLFunction/TauCeti/Analysis/Complex/UpperHalfPlane/PSL/Action.lean:126:51: This simp argument is unused:
+  RingHom.mapMatrix_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.SpecialLinearGroup.map_apply_coe, Matrix.map_apply, ← hrc, Matrix.scalar, Matrix.diagonal_apply,
+    Matrix.one_apply, apply_ite (algebraMap R ℝ)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9191/9619] Replayed TauCeti.NumberTheory.Modular
+warning: reuse/TauCeti/TauCeti/NumberTheory/Modular.lean:104:18: `Real.ofReal_le_enorm` has been deprecated: Use `Real.ofReal_le_eNorm` instead
+
+Hint: Replace the deprecated name:
+  Real.ofReal_le_en̵N̲orm
+warning: reuse/TauCeti/TauCeti/NumberTheory/Modular.lean:128:19: `Real.nnnorm_of_nonneg` has been deprecated: Use `Real.nnNorm_of_nonneg` instead
+
+Hint: Replace the deprecated name:
+  Real.nnn̵N̲orm_of_nonneg
+⚠ [9369/9619] Replayed TauCeti.NumberTheory.HeckeRing.GLn.DiagonalCosets
+warning: reuse/TauCeti/TauCeti/NumberTheory/HeckeRing/GLn/DiagonalCosets.lean:382:6: This simp argument is unused:
+  RingHom.mapMatrix_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [natDiagGL_coe n a ha, natDiagGL_coe n b hb, Matrix.diagonal_apply, Units.val_mul, Matrix.mul_apply,
+    mapGL_coe_matrix, map_apply_coe, Matrix.map_apply, algebraMap_int_eq, eq_intCast] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9395/9619] Replayed TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.AtkinLehner
+warning: reuse/TauCeti/TauCeti/NumberTheory/HeckeRing/GL2/Gamma0/AtkinLehner.lean:253:60: This simp argument is unused:
+  RingHom.mapMatrix_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mapGL_coe_matrix, algebraMap_int_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9407/9619] Replayed TauCeti.NumberTheory.HeckeRing.GLn.CosetDecomposition
+warning: reuse/TauCeti/TauCeti/NumberTheory/HeckeRing/GLn/CosetDecomposition.lean:316:47: This simp argument is unused:
+  RingHom.mapMatrix_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SpecialLinearGroup.map_apply_coe, algebraMap_int_eq, eq_intCast, Matrix.map_apply,
+    SpecialLinearGroup.coe_mul, coe_unitriSL, coe_inv_unitriSL] at hentry
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9411/9619] Replayed TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.UpperTriFactorization
+warning: reuse/TauCeti/TauCeti/NumberTheory/HeckeRing/GL2/Gamma0/UpperTriFactorization.lean:174:6: This simp argument is unused:
+  RingHom.mapMatrix_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.zero_eta, Fin.mk_one, Fin.isValue, Matrix.of_apply, Matrix.cons_val', Matrix.cons_val_zero,
+    Matrix.cons_val_fin_one, Matrix.cons_val_one, algebraMap_int_eq, Matrix.SpecialLinearGroup.map_apply_coe,
+    Int.coe_castRingHom, Matrix.map_apply, one_mul, mul_one, mul_zero, add_zero, zero_mul, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9483/9619] Replayed TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Composition
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/Composition.lean:249:9: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/Composition.lean:378:9: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+⚠ [9491/9619] Replayed TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.One
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/One.lean:117:39: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+⚠ [9493/9619] Replayed TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Action
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/Action.lean:263:54: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/Action.lean:288:14: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/Action.lean:357:54: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/Action.lean:388:14: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+⚠ [9515/9619] Replayed TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Scalar
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/Scalar.lean:97:61: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+⚠ [9517/9619] Replayed TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Prime.Recurrence
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/Prime/Recurrence.lean:56:34: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/Prime/Recurrence.lean:57:4: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/Prime/Recurrence.lean:91:35: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+⚠ [9533/9619] Replayed TauCeti.NumberTheory.ModularForms.HeckeSlash.LevelSupported
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/LevelSupported.lean:133:6: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/LevelSupported.lean:144:6: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+⚠ [9535/9619] Replayed TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Prime.Power
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/Prime/Power.lean:151:48: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/Prime/Power.lean:215:21: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+⚠ [9537/9619] Replayed TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Composite
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/Composite.lean:92:44: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/Composite.lean:95:56: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/Composite.lean:168:21: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/Composite.lean:170:46: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/Composite.lean:187:6: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+⚠ [9539/9619] Replayed TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.CoefficientFormula
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/CoefficientFormula.lean:68:17: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/CoefficientFormula.lean:69:28: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/CoefficientFormula.lean:95:6: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+⚠ [9561/9619] Replayed TauCeti.MeasureTheory.Integral.Bochner.Basic
+warning: reuse/TauCeti/TauCeti/MeasureTheory/Integral/Bochner/Basic.lean:269:8: `MeasureTheory.eLpNorm_one_eq_lintegral_enorm` has been deprecated: Use `MeasureTheory.eLpNorm_one_eq_lintegral_eNorm` instead
+
+Hint: Replace the deprecated name:
+  eLpNorm_one_eq_lintegral_en̵N̲orm
+warning: reuse/TauCeti/TauCeti/MeasureTheory/Integral/Bochner/Basic.lean:270:8: `MeasureTheory.ofReal_integral_norm_eq_lintegral_enorm` has been deprecated: Use `MeasureTheory.ofReal_integral_norm_eq_lintegral_eNorm` instead
+
+Hint: Replace the deprecated name:
+  ofReal_integral_norm_eq_lintegral_en̵N̲orm
+⚠ [9573/9619] Replayed TauCeti.NumberTheory.ModularForms.HeckeSlash.Diamond
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Diamond.lean:252:6: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Diamond.lean:252:28: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Diamond.lean:296:14: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+⚠ [9581/9619] Replayed TauCeti.NumberTheory.ModularForms.Petersson.Hecke
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/Petersson/Hecke.lean:89:13: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+⚠ [9583/9619] Replayed TauCeti.NumberTheory.ModularForms.Petersson.Normal
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/Petersson/Normal.lean:116:4: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+⚠ [9621/10189] Replayed TauCeti.NumberTheory.ModularForms.Newforms.Descent.Cosets
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/Newforms/Descent/Cosets.lean:215:2: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9651/10189] Replayed TauCeti.NumberTheory.ModularForms.Newforms.RingEigenvalue
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/Newforms/RingEigenvalue.lean:101:4: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/Newforms/RingEigenvalue.lean:137:71: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+⚠ [9659/10189] Replayed TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.EigenFromPrimes
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/EigenFromPrimes.lean:65:32: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/EigenFromPrimes.lean:73:48: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/EigenFromPrimes.lean:88:68: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/EigenFromPrimes.lean:96:38: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/EigenFromPrimes.lean:118:66: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/EigenFromPrimes.lean:119:64: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/HeckeSlash/Nebentypus/EigenFromPrimes.lean:146:64: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+⚠ [9663/10189] Replayed TauCeti.NumberTheory.ModularForms.Newforms.Eigenform
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/Newforms/Eigenform.lean:202:13: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/Newforms/Eigenform.lean:218:19: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+⚠ [9671/10189] Replayed TauCeti.NumberTheory.ModularForms.Newforms.MultiplicityOne
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/Newforms/MultiplicityOne.lean:149:10: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/Newforms/MultiplicityOne.lean:149:52: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+⚠ [9679/10189] Replayed TauCeti.NumberTheory.ModularForms.AtkinLehner.Operator
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/AtkinLehner/Operator.lean:444:6: This simp argument is unused:
+  RingHom.mapMatrix_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [coe_atkinLehnerGL, mapGL_coe_matrix, Matrix.SpecialLinearGroup.map_apply_coe, algebraMap_int_eq,
+    Int.coe_castRingHom, hγM]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9681/10189] Replayed TauCeti.NumberTheory.ModularForms.AtkinLehner.Gamma1
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/AtkinLehner/Gamma1.lean:105:45: This simp argument is unused:
+  RingHom.mapMatrix_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.GeneralLinearGroup.coe_mul, coe_atkinLehnerGL, mapGL_coe_matrix,
+    Matrix.SpecialLinearGroup.map_apply_coe, algebraMap_int_eq, Int.coe_castRingHom, ← Matrix.map_mul_intCast, hmul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/AtkinLehner/Gamma1.lean:121:47: This simp argument is unused:
+  RingHom.mapMatrix_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.GeneralLinearGroup.coe_mul, coe_atkinLehnerGL, mapGL_coe_matrix,
+    Matrix.SpecialLinearGroup.map_apply_coe, algebraMap_int_eq, Int.coe_castRingHom, ← Matrix.map_mul_intCast, hmul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/AtkinLehner/Gamma1.lean:341:45: This simp argument is unused:
+  RingHom.mapMatrix_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.GeneralLinearGroup.coe_mul, coe_atkinLehnerGL, mapGL_coe_matrix,
+    Matrix.SpecialLinearGroup.map_apply_coe, algebraMap_int_eq, Int.coe_castRingHom, ← Matrix.map_mul_intCast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9689/10189] Replayed TauCeti.NumberTheory.ModularForms.AtkinLehner.Hecke
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/AtkinLehner/Hecke.lean:124:13: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/AtkinLehner/Hecke.lean:134:13: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/AtkinLehner/Hecke.lean:346:13: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/AtkinLehner/Hecke.lean:409:13: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/AtkinLehner/Hecke.lean:428:13: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+⚠ [9691/10189] Replayed TauCeti.NumberTheory.ModularForms.Fricke.Hecke
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/Fricke/Hecke.lean:88:13: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+⚠ [9717/10189] Replayed TauCeti.GroupTheory.FiniteAbelian.CharacterOrthogonality
+warning: reuse/TauCeti/TauCeti/GroupTheory/FiniteAbelian/CharacterOrthogonality.lean:204:30: `Abelianization.commutator_subset_ker` has been deprecated: Use `Group.Abelianization.commutator_le_ker` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.commutator_subset_ker` to `Group.Abelianization.commutator_le_ker x`).
+
+Hint: Replace the deprecated name:
+  A̵b̵e̵l̵i̵a̵n̵i̵z̵a̵t̵i̵o̵n̵.̵c̵o̵m̵m̵u̵t̵a̵t̵o̵r̵_̵s̵u̵b̵s̵e̵t̵_̵k̵e̵r̵G̲r̲o̲u̲p̲.̲A̲b̲e̲l̲i̲a̲n̲i̲z̲a̲t̲i̲o̲n̲.̲c̲o̲m̲m̲u̲t̲a̲t̲o̲r̲_̲l̲e̲_̲k̲e̲r̲
+⚠ [9719/10189] Replayed TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+warning: reuse/TauCeti/TauCeti/LinearAlgebra/Eigenspace/JointEigenvector/Basic.lean:114:46: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+warning: reuse/TauCeti/TauCeti/LinearAlgebra/Eigenspace/JointEigenvector/Basic.lean:126:11: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+warning: reuse/TauCeti/TauCeti/LinearAlgebra/Eigenspace/JointEigenvector/Basic.lean:362:57: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+⚠ [9737/10189] Replayed TauCeti.NumberTheory.ModularForms.Newforms.FullEigenform
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/Newforms/FullEigenform.lean:107:14: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/Newforms/FullEigenform.lean:110:15: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+⚠ [9889/10189] Replayed TauCeti.RingTheory.Kaehler.BaseChange
+warning: reuse/TauCeti/TauCeti/RingTheory/Kaehler/BaseChange.lean:77:20: `finrank_eq_one_iff_of_nonzero` has been deprecated: Use `finrank_eq_one_iff_of_ne_zero` instead
+
+Hint: Replace the deprecated name:
+  finrank_eq_one_iff_of_no̵n̵e̲_̲zero
+⚠ [9969/10189] Replayed TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.Basic
+warning: reuse/TauCeti/TauCeti/AlgebraicGeometry/EllipticCurve/Affine/FunctionField/InfinityPlace/Basic.lean:208:43: `RatFunc.inftyValuation_of_nonzero` has been deprecated: Use `RatFunc.inftyValuation_of_ne_zero` instead
+
+Hint: Replace the deprecated name:
+  RatFunc.inftyValuation_of_no̵n̵e̲_̲zero
+warning: reuse/TauCeti/TauCeti/AlgebraicGeometry/EllipticCurve/Affine/FunctionField/InfinityPlace/Basic.lean:209:4: `RatFunc.inftyValuation_of_nonzero` has been deprecated: Use `RatFunc.inftyValuation_of_ne_zero` instead
+
+Hint: Replace the deprecated name:
+  RatFunc.inftyValuation_of_no̵n̵e̲_̲zero
+warning: reuse/TauCeti/TauCeti/AlgebraicGeometry/EllipticCurve/Affine/FunctionField/InfinityPlace/Basic.lean:209:49: `RatFunc.inftyValuation_of_nonzero` has been deprecated: Use `RatFunc.inftyValuation_of_ne_zero` instead
+
+Hint: Replace the deprecated name:
+  RatFunc.inftyValuation_of_no̵n̵e̲_̲zero
+warning: reuse/TauCeti/TauCeti/AlgebraicGeometry/EllipticCurve/Affine/FunctionField/InfinityPlace/Basic.lean:284:4: `RatFunc.inftyValuation_of_nonzero` has been deprecated: Use `RatFunc.inftyValuation_of_ne_zero` instead
+
+Hint: Replace the deprecated name:
+  RatFunc.inftyValuation_of_no̵n̵e̲_̲zero
+⚠ [9979/10189] Replayed TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Place
+warning: reuse/TauCeti/TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/Place.lean:10:0: 'Mathlib.RingTheory.DedekindDomain.AdicValuation' has been deprecated: please replace this import by
+
+import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.RingTheory.DedekindDomain.AdicValuation.Valuation
+⚠ [9987/10189] Replayed TauCeti.RingTheory.DedekindDomain.AdicValuation.Basic
+warning: reuse/TauCeti/TauCeti/RingTheory/DedekindDomain/AdicValuation/Basic.lean:8:0: 'Mathlib.RingTheory.DedekindDomain.AdicValuation' has been deprecated: please replace this import by
+
+import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.RingTheory.DedekindDomain.AdicValuation.Valuation
+⚠ [10191/10707] Replayed TauCeti.FieldTheory.FunctionField.AffineModel.Extension
+warning: reuse/TauCeti/TauCeti/FieldTheory/FunctionField/AffineModel/Extension.lean:8:0: 'Mathlib.NumberTheory.RamificationInertia.Valuation' has been deprecated: please replace this import by
+
+import Mathlib.RingTheory.DedekindDomain.AdicValuation.Ramification
+⚠ [10247/10707] Replayed TauCeti.FieldTheory.Galois.FixedField
+warning: reuse/TauCeti/TauCeti/FieldTheory/Galois/FixedField.lean:126:13: `IntermediateField.le_iff_le` has been deprecated: Use `IntermediateField.le_fixedField_iff_le_fixingSubgroup` instead
+
+Hint: Replace the deprecated name:
+  I̵n̵t̵e̵r̵m̵e̵d̵i̵a̵t̵e̵F̵i̵e̵l̵d̵.̵l̵e̵_̵i̵f̵f̵_̵l̵e̵l̲e̲_̲f̲i̲x̲e̲d̲F̲i̲e̲l̲d̲_̲i̲f̲f̲_̲l̲e̲_̲f̲i̲x̲i̲n̲g̲S̲u̲b̲g̲r̲o̲u̲p̲
+warning: reuse/TauCeti/TauCeti/FieldTheory/Galois/FixedField.lean:140:11: `IntermediateField.le_iff_le` has been deprecated: Use `IntermediateField.le_fixedField_iff_le_fixingSubgroup` instead
+
+Hint: Replace the deprecated name:
+  l̵e̵_̵i̵f̵f̵_̵l̵e̵l̲e̲_̲f̲i̲x̲e̲d̲F̲i̲e̲l̲d̲_̲i̲f̲f̲_̲l̲e̲_̲f̲i̲x̲i̲n̲g̲S̲u̲b̲g̲r̲o̲u̲p̲
+warning: reuse/TauCeti/TauCeti/FieldTheory/Galois/FixedField.lean:151:39: `IntermediateField.le_iff_le` has been deprecated: Use `IntermediateField.le_fixedField_iff_le_fixingSubgroup` instead
+
+Hint: Replace the deprecated name:
+  l̵e̵_̵i̵f̵f̵_̵l̵e̵l̲e̲_̲f̲i̲x̲e̲d̲F̲i̲e̲l̲d̲_̲i̲f̲f̲_̲l̲e̲_̲f̲i̲x̲i̲n̲g̲S̲u̲b̲g̲r̲o̲u̲p̲
+warning: reuse/TauCeti/TauCeti/FieldTheory/Galois/FixedField.lean:266:38: `IntermediateField.le_iff_le` has been deprecated: Use `IntermediateField.le_fixedField_iff_le_fixingSubgroup` instead
+
+Hint: Replace the deprecated name:
+  I̵n̵t̵e̵r̵m̵e̵d̵i̵a̵t̵e̵F̵i̵e̵l̵d̵.̵l̵e̵_̵i̵f̵f̵_̵l̵e̵l̲e̲_̲f̲i̲x̲e̲d̲F̲i̲e̲l̲d̲_̲i̲f̲f̲_̲l̲e̲_̲f̲i̲x̲i̲n̲g̲S̲u̲b̲g̲r̲o̲u̲p̲
+warning: reuse/TauCeti/TauCeti/FieldTheory/Galois/FixedField.lean:345:50: `IntermediateField.le_iff_le` has been deprecated: Use `IntermediateField.le_fixedField_iff_le_fixingSubgroup` instead
+
+Hint: Replace the deprecated name:
+  l̵e̵_̵i̵f̵f̵_̵l̵e̵l̲e̲_̲f̲i̲x̲e̲d̲F̲i̲e̲l̲d̲_̲i̲f̲f̲_̲l̲e̲_̲f̲i̲x̲i̲n̲g̲S̲u̲b̲g̲r̲o̲u̲p̲
+⚠ [10313/10707] Replayed TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.ZSMul
+warning: reuse/TauCeti/TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.lean:968:76: Unused tactic linter: there are no goals left for `try ring`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [10365/10707] Replayed TauCeti.RingTheory.FractionalIdeal.Operations
+warning: reuse/TauCeti/TauCeti/RingTheory/FractionalIdeal/Operations.lean:99:32: `FractionalIdeal.coe_coeIdeal` has been deprecated: Use `FractionalIdeal.coeToSubmodule_coeIdeal` instead
+
+Hint: Replace the deprecated name:
+  F̵r̵a̵c̵t̵i̵o̵n̵a̵l̵I̵d̵e̵a̵l̵.̵c̵o̵e̵_̵c̵o̵e̵I̵d̵e̵a̵l̵c̲o̲e̲T̲o̲S̲u̲b̲m̲o̲d̲u̲l̲e̲_̲c̲o̲e̲I̲d̲e̲a̲l̲
+warning: reuse/TauCeti/TauCeti/RingTheory/FractionalIdeal/Operations.lean:99:62: `FractionalIdeal.coe_coeIdeal` has been deprecated: Use `FractionalIdeal.coeToSubmodule_coeIdeal` instead
+
+Hint: Replace the deprecated name:
+  F̵r̵a̵c̵t̵i̵o̵n̵a̵l̵I̵d̵e̵a̵l̵.̵c̵o̵e̵_̵c̵o̵e̵I̵d̵e̵a̵l̵c̲o̲e̲T̲o̲S̲u̲b̲m̲o̲d̲u̲l̲e̲_̲c̲o̲e̲I̲d̲e̲a̲l̲
+warning: reuse/TauCeti/TauCeti/RingTheory/FractionalIdeal/Operations.lean:146:4: `FractionalIdeal.coe_spanSingleton` has been deprecated: Use `FractionalIdeal.coeToSubmodule_spanSingleton` instead
+
+Hint: Replace the deprecated name:
+  coeT̲o̲S̲u̲b̲m̲o̲d̲u̲l̲e̲_spanSingleton
+warning: reuse/TauCeti/TauCeti/RingTheory/FractionalIdeal/Operations.lean:146:23: `FractionalIdeal.coe_one` has been deprecated: Use `FractionalIdeal.coeToSubmodule_one` instead
+
+Hint: Replace the deprecated name:
+  coeT̲o̲S̲u̲b̲m̲o̲d̲u̲l̲e̲_one
+warning: reuse/TauCeti/TauCeti/RingTheory/FractionalIdeal/Operations.lean:175:8: `FractionalIdeal.coe_coeIdeal` has been deprecated: Use `FractionalIdeal.coeToSubmodule_coeIdeal` instead
+
+Hint: Replace the deprecated name:
+  FractionalIdeal.coeT̲o̲S̲u̲b̲m̲o̲d̲u̲l̲e̲_coeIdeal
+⚠ [10385/10707] Replayed TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.ToClass
+warning: reuse/TauCeti/TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/ToClass.lean:387:47: `FractionalIdeal.coe_spanSingleton` has been deprecated: Use `FractionalIdeal.coeToSubmodule_spanSingleton` instead
+
+Hint: Replace the deprecated name:
+  FractionalIdeal.coeT̲o̲S̲u̲b̲m̲o̲d̲u̲l̲e̲_spanSingleton
+warning: reuse/TauCeti/TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/ToClass.lean:423:60: `FractionalIdeal.coe_one` has been deprecated: Use `FractionalIdeal.coeToSubmodule_one` instead
+
+Hint: Replace the deprecated name:
+  FractionalIdeal.coeT̲o̲S̲u̲b̲m̲o̲d̲u̲l̲e̲_one
+⚠ [10425/10707] Replayed TauCeti.RingTheory.DedekindDomain.Overring
+warning: reuse/TauCeti/TauCeti/RingTheory/DedekindDomain/Overring.lean:15:0: 'Mathlib.RingTheory.DedekindDomain.AdicValuation' has been deprecated: please replace this import by
+
+import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.RingTheory.DedekindDomain.AdicValuation.Valuation
+⚠ [10433/10707] Replayed TauCeti.FieldTheory.FunctionField.Differential.Weil
+warning: reuse/TauCeti/TauCeti/FieldTheory/FunctionField/Differential/Weil.lean:263:8: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+warning: reuse/TauCeti/TauCeti/FieldTheory/FunctionField/Differential/Weil.lean:271:8: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+warning: reuse/TauCeti/TauCeti/FieldTheory/FunctionField/Differential/Weil.lean:271:70: `Module.End.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : One F} [self : IsOneApplyEqSelf F]
+    (x : α), 1 x = x
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M] (x : M), 1 x = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+⚠ [10441/10707] Replayed TauCeti.FieldTheory.FunctionField.Differential.Dimension
+warning: reuse/TauCeti/TauCeti/FieldTheory/FunctionField/Differential/Dimension.lean:251:10: `finrank_eq_one_iff_of_nonzero'` has been deprecated: Use `finrank_eq_one_iff_of_ne_zero'` instead
+
+Hint: Replace the deprecated name:
+  finrank_eq_one_iff_of_no̵n̵e̲_̲zero'
+⚠ [10447/10707] Replayed TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
+warning: reuse/TauCeti/TauCeti/FieldTheory/FunctionField/Place/RatFunc/Basic.lean:126:4: `RatFunc.inftyValuation_of_nonzero` has been deprecated: Use `RatFunc.inftyValuation_of_ne_zero` instead
+
+Hint: Replace the deprecated name:
+  RatFunc.inftyValuation_of_no̵n̵e̲_̲zero
+⚠ [10453/10707] Replayed TauCeti.AlgebraicGeometry.WeilDivisor.Dedekind.Basic
+warning: reuse/TauCeti/TauCeti/AlgebraicGeometry/WeilDivisor/Dedekind/Basic.lean:11:0: 'Mathlib.RingTheory.DedekindDomain.AdicValuation' has been deprecated: please replace this import by
+
+import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.RingTheory.DedekindDomain.AdicValuation.Valuation
+⚠ [10495/10707] Replayed TauCeti.RingTheory.DedekindDomain.Different.Basic
+warning: reuse/TauCeti/TauCeti/RingTheory/DedekindDomain/Different/Basic.lean:98:8: `FractionalIdeal.coe_dual_one` has been deprecated: Use `FractionalIdeal.coeToSubmodule_dual_one` instead
+
+Hint: Replace the deprecated name:
+  FractionalIdeal.coeT̲o̲S̲u̲b̲m̲o̲d̲u̲l̲e̲_dual_one
+warning: reuse/TauCeti/TauCeti/RingTheory/DedekindDomain/Different/Basic.lean:98:56: `FractionalIdeal.mem_coe` has been deprecated: Use `FractionalIdeal.mem_coeToSubmodule` instead
+
+Hint: Replace the deprecated name:
+  FractionalIdeal.mem_coeT̲o̲S̲u̲b̲m̲o̲d̲u̲l̲e̲
+warning: reuse/TauCeti/TauCeti/RingTheory/DedekindDomain/Different/Basic.lean:207:37: `FractionalIdeal.mem_coe` has been deprecated: Use `FractionalIdeal.mem_coeToSubmodule` instead
+
+Hint: Replace the deprecated name:
+  FractionalIdeal.mem_coeT̲o̲S̲u̲b̲m̲o̲d̲u̲l̲e̲
+warning: reuse/TauCeti/TauCeti/RingTheory/DedekindDomain/Different/Basic.lean:209:60: `FractionalIdeal.coe_one` has been deprecated: Use `FractionalIdeal.coeToSubmodule_one` instead
+
+Hint: Replace the deprecated name:
+  FractionalIdeal.coeT̲o̲S̲u̲b̲m̲o̲d̲u̲l̲e̲_one
+warning: reuse/TauCeti/TauCeti/RingTheory/DedekindDomain/Different/Basic.lean:211:4: `FractionalIdeal.mem_coe` has been deprecated: Use `FractionalIdeal.mem_coeToSubmodule` instead
+
+Hint: Replace the deprecated name:
+  FractionalIdeal.mem_coeT̲o̲S̲u̲b̲m̲o̲d̲u̲l̲e̲
+warning: reuse/TauCeti/TauCeti/RingTheory/DedekindDomain/Different/Basic.lean:281:8: `FractionalIdeal.coe_div` has been deprecated: Use `FractionalIdeal.coeToSubmodule_div` instead
+
+Hint: Replace the deprecated name:
+  FractionalIdeal.coeT̲o̲S̲u̲b̲m̲o̲d̲u̲l̲e̲_div
+warning: reuse/TauCeti/TauCeti/RingTheory/DedekindDomain/Different/Basic.lean:281:45: `FractionalIdeal.coe_one` has been deprecated: Use `FractionalIdeal.coeToSubmodule_one` instead
+
+Hint: Replace the deprecated name:
+  FractionalIdeal.coeT̲o̲S̲u̲b̲m̲o̲d̲u̲l̲e̲_one
+warning: reuse/TauCeti/TauCeti/RingTheory/DedekindDomain/Different/Basic.lean:282:31: `FractionalIdeal.coe_one` has been deprecated: Use `FractionalIdeal.coeToSubmodule_one` instead
+
+Hint: Replace the deprecated name:
+  FractionalIdeal.coeT̲o̲S̲u̲b̲m̲o̲d̲u̲l̲e̲_one
+⚠ [10497/10707] Replayed TauCeti.FieldTheory.FunctionField.Different.Basic
+warning: reuse/TauCeti/TauCeti/FieldTheory/FunctionField/Different/Basic.lean:138:8: `FractionalIdeal.coe_dual_one` has been deprecated: Use `FractionalIdeal.coeToSubmodule_dual_one` instead
+
+Hint: Replace the deprecated name:
+  FractionalIdeal.coeT̲o̲S̲u̲b̲m̲o̲d̲u̲l̲e̲_dual_one
+warning: reuse/TauCeti/TauCeti/FieldTheory/FunctionField/Different/Basic.lean:138:38: `FractionalIdeal.coe_one` has been deprecated: Use `FractionalIdeal.coeToSubmodule_one` instead
+
+Hint: Replace the deprecated name:
+  FractionalIdeal.coeT̲o̲S̲u̲b̲m̲o̲d̲u̲l̲e̲_one
+⚠ [10727/11135] Replayed TauCeti.FieldTheory.Finite.FrobeniusFixed
+warning: reuse/TauCeti/TauCeti/FieldTheory/Finite/FrobeniusFixed.lean:84:4: `FiniteField.X_pow_card_sub_X_ne_zero` has been deprecated: Use `Polynomial.X_pow_sub_X_ne_zero` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.X_pow_card_sub_X_ne_zero` to `X_pow_sub_X_ne_zero x`).
+
+Hint: Replace the deprecated name:
+  _̵r̵o̵o̵t̵_̵.̵F̵i̵n̵i̵t̵e̵F̵i̵e̵l̵d̵.̵X̵_̵p̵o̵w̵_̵c̵a̵r̵d̵_̵s̵u̵b̵_̵X̵_̵n̵e̵_̵z̵e̵r̵o̵X̲_̲p̲o̲w̲_̲s̲u̲b̲_̲X̲_̲n̲e̲_̲z̲e̲r̲o̲
+ℹ [10749/11135] Replayed CoprimeDirichletProduct
+info: reuse/CoprimeDirichletProduct.lean:66:0: 'TauCeti.conductor_mul_eq_mul_of_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: reuse/CoprimeDirichletProduct.lean:67:0: 'AbcLFunctions.DirichletSide.wSectorTerm_reflect_crt' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [10751/11135] Replayed SquarefreeJacobiChar
+info: reuse/SquarefreeJacobiChar.lean:138:0: 'AbcLFunctions.DirichletSide.squarefreeJacobiChar_isPrimitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: reuse/SquarefreeJacobiChar.lean:139:0: 'AbcLFunctions.DirichletSide.squarefreeJacobiChar_intCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [19923/20499] Replayed JacobiSquareClasses
+info: reuse/JacobiSquareClasses.lean:50:0: 'AbcLFunctions.DirichletSide.jacobiSym_squarefreePart_of_modEq_mul_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [19927/20499] Replayed SquareClassGroup
+info: reuse/SquareClassGroup.lean:78:0: 'AbcLFunctions.DirichletSide.natUnitSquareClass_eq_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: reuse/SquareClassGroup.lean:79:0: 'AbcLFunctions.DirichletSide.squareClassDirichletCharacter_isQuadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [20011/20499] Replayed SeveralComplexVariables.Reinhardt.Hull
+warning: reuse/lean-SCV/SeveralComplexVariables/Reinhardt/Hull.lean:119:14: `nnnorm_pos` has been deprecated: Use `nnNorm_pos` instead
+
+Hint: Replace the deprecated name:
+  nnn̵N̲orm_pos
+warning: reuse/lean-SCV/SeveralComplexVariables/Reinhardt/Hull.lean:119:53: `nnnorm_pos` has been deprecated: Use `nnNorm_pos` instead
+
+Hint: Replace the deprecated name:
+  nnn̵N̲orm_pos
+⚠ [20013/20499] Replayed SeveralComplexVariables.PowerSeriesConvergence.Analytic
+warning: reuse/lean-SCV/SeveralComplexVariables/PowerSeriesConvergence/Analytic.lean:87:60: `coe_nnnorm` has been deprecated: Use `coe_nnNorm` instead
+
+Hint: Replace the deprecated name:
+  coe_nnn̵N̲orm
+ℹ [20027/20499] Replayed BochnerBridge
+info: reuse/BochnerBridge.lean:36:0: 'SeveralComplexVariables.exists_extension_tubeDomain_convexHull_fin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: reuse/BochnerBridge.lean:37:0: 'AbcLFunctions.Continuation.bochnerTubeConvexification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: reuse/BochnerBridge.lean:38:0: 'AbcLFunctions.Continuation.exists_entire_of_reflection_germs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: reuse/BochnerBridge.lean:39:0: 'AbcLFunctions.Continuation.bochner_exists_entire_with_growth_of_initial_tubes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [20087/20499] Replayed TauCeti.NumberTheory.ModularForms.AtkinLehner.Sign
+warning: reuse/TauCetiLFunction/TauCeti/NumberTheory/ModularForms/AtkinLehner/Sign.lean:180:13: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+⚠ [20103/20499] Replayed TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.DefectIdeal
+warning: reuse/TauCeti/TauCeti/AlgebraicGeometry/EllipticCurve/MinimalModel/DefectIdeal.lean:191:6: `FractionalIdeal.count_coe` has been deprecated: Use `FractionalIdeal.count_coeIdeal` instead
+
+Hint: Replace the deprecated name:
+  FractionalIdeal.count_coeI̲d̲e̲a̲l̲
+warning: reuse/TauCeti/TauCeti/AlgebraicGeometry/EllipticCurve/MinimalModel/DefectIdeal.lean:192:6: `FractionalIdeal.count_coe` has been deprecated: Use `FractionalIdeal.count_coeIdeal` instead
+
+Hint: Replace the deprecated name:
+  FractionalIdeal.count_coeI̲d̲e̲a̲l̲
+⚠ [20109/20499] Replayed TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.GlobalExistence
+warning: reuse/TauCeti/TauCeti/AlgebraicGeometry/EllipticCurve/MinimalModel/GlobalExistence.lean:334:9: `FractionalIdeal.count_coe` has been deprecated: Use `FractionalIdeal.count_coeIdeal` instead
+
+Hint: Replace the deprecated name:
+  FractionalIdeal.count_coeI̲d̲e̲a̲l̲
+⚠ [20350/21160] Replayed GaussSupport
+warning: reuse/real-dirichlet-dbn-gauss/GaussSupport.lean:26:0: automatically included section variable(s) unused in theorem `DBN.Gen.natCast_cpow_half`:
+  [NeZero N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [20352/21160] Replayed GaussQuad
+warning: reuse/real-dirichlet-dbn-gauss/GaussQuad.lean:76:23: Unused tactic linter: there are no goals left for `ring`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: reuse/real-dirichlet-dbn-gauss/GaussQuad.lean:186:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: reuse/real-dirichlet-dbn-gauss/GaussQuad.lean:377:31: Unused tactic linter: there are no goals left for `ring`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [20354/21160] Replayed GaussPrime
+warning: reuse/real-dirichlet-dbn-gauss/GaussPrime.lean:31:13: `Set.toFinset_setOf` has been deprecated: Use `Set.toFinset_ofPred` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵t̵o̵F̵i̵n̵s̵e̵t̵_̵s̵e̵t̵O̵f̵S̲e̲t̲.̲t̲o̲F̲i̲n̲s̲e̲t̲_̲o̲f̲P̲r̲e̲d̲
+warning: reuse/real-dirichlet-dbn-gauss/GaussPrime.lean:53:36: Variable name `hp2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: reuse/real-dirichlet-dbn-gauss/GaussPrime.lean:101:15: `AddChar.one_apply` has been deprecated: Use `one_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {β : outParam (Type u_3)} {inst : FunLike F α β} {inst_1 : One β}
+    {inst_2 : One F} [self : IsOneApply F] (x : α), 1 x = 1
+instead of
+  ∀ {A : Type u_1} {M : Type u_3} [inst : AddMonoid A] [inst_1 : Monoid M] (a : A), 1 a = 1
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply x`).
+warning: reuse/real-dirichlet-dbn-gauss/GaussPrime.lean:154:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: reuse/real-dirichlet-dbn-gauss/GaussPrime.lean:160:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: reuse/real-dirichlet-dbn-gauss/GaussPrime.lean:164:31: This simp argument is unused:
+  I_sq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h3, I_pow_four]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [20356/21160] Replayed GaussCRT
+warning: reuse/real-dirichlet-dbn-gauss/GaussCRT.lean:117:27: Unused tactic linter: there are no goals left for `ring`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [20360/21160] Replayed GenChi4
+warning: reuse/real-dirichlet-dbn-gauss/GenChi4.lean:88:53: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [20430/21160] Replayed OAI.NumberTheory.Ostmann.QuadraticSieveJacobiCharacter
+warning: reuse/ostmann/OAI/NumberTheory/Ostmann/QuadraticSieveJacobiCharacter.lean:29:8: `ZMod.coe_int_isUnit_iff_isCoprime` has been deprecated: Use `ZMod.isUnit_intCast_iff_isCoprime` instead
+
+Hint: Replace the deprecated name:
+  Z̵M̵o̵d̵.̵c̵o̵e̵_̵i̵n̵t̵_̵i̵s̵U̵n̵i̵t̵_̵i̵f̵f̵_̵i̵s̵C̵o̵p̵r̵i̵m̵e̵Z̲M̲o̲d̲.̲i̲s̲U̲n̲i̲t̲_̲i̲n̲t̲C̲a̲s̲t̲_̲i̲f̲f̲_̲i̲s̲C̲o̲p̲r̲i̲m̲e̲
+⚠ [20516/21160] Replayed GaussTwo
+warning: reuse/real-dirichlet-dbn-gauss/GaussTwo.lean:141:62: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.sum_insert (show (0 : ZMod 8) ∉ ({ 1, 2, 3, 4, 5, 6, 7 } : Finset (ZMod 8)) by decide),
+    Finset.sum_insert (show (1 : ZMod 8) ∉ ({ 2, 3, 4, 5, 6, 7 } : Finset (ZMod 8)) by decide),
+    Finset.sum_insert (show (2 : ZMod 8) ∉ ({ 3, 4, 5, 6, 7 } : Finset (ZMod 8)) by decide),
+    Finset.sum_insert (show (3 : ZMod 8) ∉ ({ 4, 5, 6, 7 } : Finset (ZMod 8)) by decide),
+    Finset.sum_insert (show (4 : ZMod 8) ∉ ({ 5, 6, 7 } : Finset (ZMod 8)) by decide),
+    Finset.sum_insert (show (5 : ZMod 8) ∉ ({ 6, 7 } : Finset (ZMod 8)) by decide),
+    Finset.sum_insert (show (6 : ZMod 8) ∉ ({ 7 } : Finset (ZMod 8)) by decide), Finset.sum_singleton, h0, h2, h4, h6,
+    zero_mul, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: reuse/real-dirichlet-dbn-gauss/GaussTwo.lean:165:41: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: reuse/real-dirichlet-dbn-gauss/GaussTwo.lean:183:41: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [20518/21160] Replayed GaussSign
+warning: reuse/real-dirichlet-dbn-gauss/GaussSign.lean:67:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: reuse/real-dirichlet-dbn-gauss/GaussSign.lean:70:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: reuse/real-dirichlet-dbn-gauss/GaussSign.lean:199:27: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: reuse/real-dirichlet-dbn-gauss/GaussSign.lean:200:31: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: reuse/real-dirichlet-dbn-gauss/GaussSign.lean:205:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: reuse/real-dirichlet-dbn-gauss/GaussSign.lean:206:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: reuse/real-dirichlet-dbn-gauss/GaussSign.lean:212:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: reuse/real-dirichlet-dbn-gauss/GaussSign.lean:212:48: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: reuse/real-dirichlet-dbn-gauss/GaussSign.lean:212:59: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: reuse/real-dirichlet-dbn-gauss/GaussSign.lean:215:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: reuse/real-dirichlet-dbn-gauss/GaussSign.lean:215:52: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: reuse/real-dirichlet-dbn-gauss/GaussSign.lean:215:63: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: reuse/real-dirichlet-dbn-gauss/GaussSign.lean:216:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: reuse/real-dirichlet-dbn-gauss/GaussSign.lean:218:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: reuse/real-dirichlet-dbn-gauss/GaussSign.lean:218:53: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: reuse/real-dirichlet-dbn-gauss/GaussSign.lean:218:64: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: reuse/real-dirichlet-dbn-gauss/GaussSign.lean:221:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: reuse/real-dirichlet-dbn-gauss/GaussSign.lean:221:49: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: reuse/real-dirichlet-dbn-gauss/GaussSign.lean:221:60: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: reuse/real-dirichlet-dbn-gauss/GaussSign.lean:222:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+ℹ [20520/21160] Replayed DirichletGaussBridge
+info: reuse/DirichletGaussBridge.lean:33:0: 'DBN.Gen.rootNumber_eq_one_of_real_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: reuse/DirichletGaussBridge.lean:34:0: 'DBN.Gen.gauss_sign_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: reuse/DirichletGaussBridge.lean:35:0: 'AbcLFunctions.DirichletSide.rootNumber_eq_one_of_quadratic_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: reuse/DirichletGaussBridge.lean:36:0: 'AbcLFunctions.DirichletSide.reflectionMultiplier_eq_of_quadratic_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [20522/21160] Replayed PrimitiveJacobiTwist
+info: reuse/PrimitiveJacobiTwist.lean:193:0: 'AbcLFunctions.DirichletSide.primitiveJacobiTwist_intCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: reuse/PrimitiveJacobiTwist.lean:194:0: 'AbcLFunctions.DirichletSide.primitiveJacobiTwist_eq_sectorSign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: reuse/PrimitiveJacobiTwist.lean:195:0: 'AbcLFunctions.DirichletSide.primitiveJacobiTwist_eq_zero_of_odd_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: reuse/PrimitiveJacobiTwist.lean:196:0: 'AbcLFunctions.DirichletSide.primitiveJacobiTwist_rootNumber' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: reuse/PrimitiveJacobiTwist.lean:197:0: 'AbcLFunctions.DirichletSide.primitiveJacobiTwist_reflectionMultiplier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: reuse/PrimitiveJacobiTwist.lean:198:0: 'AbcLFunctions.DirichletSide.primitiveJacobiTwist_wSectorTerm_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: reuse/PrimitiveJacobiTwist.lean:199:0: 'AbcLFunctions.DirichletSide.primitiveJacobiTwist_reflectionMultiplier_of_modEq_mul_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [20566/21160] Replayed JacobiReflectionMatrix
+info: reuse/JacobiReflectionMatrix.lean:236:0: 'AbcLFunctions.DirichletSide.jacobiSectorSum_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: reuse/JacobiReflectionMatrix.lean:237:0: 'AbcLFunctions.DirichletSide.jacobiReflectionEntry_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: reuse/JacobiReflectionMatrix.lean:238:0: 'AbcLFunctions.DirichletSide.jacobiReflectionEntry_strip_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: reuse/JacobiReflectionMatrix.lean:239:0: 'AbcLFunctions.DirichletSide.jacobiSectorTerm_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: reuse/JacobiReflectionMatrix.lean:240:0: 'AbcLFunctions.DirichletSide.jacobiSectorSum_reflect_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [20936/21160] Replayed OAI.NumberTheory.Ostmann.QuadraticSieveSmoothingGcdLattice
+warning: reuse/ostmann/OAI/NumberTheory/Ostmann/QuadraticSieveSmoothingGcdLattice.lean:75:16: `Int.odd_coe_nat` has been deprecated: Use `Int.odd_natCast` instead
+
+Hint: Replace the deprecated name:
+  I̵n̵t̵.̵o̵d̵d̵_̵c̵o̵e̵_̵n̵a̵t̵I̲n̲t̲.̲o̲d̲d̲_̲n̲a̲t̲C̲a̲s̲t̲
+⚠ [21092/21160] Replayed OAI.NumberTheory.Ostmann.QuadraticSieveDualAggregateZeroLargePartition
+warning: reuse/ostmann/OAI/NumberTheory/Ostmann/QuadraticSieveDualAggregateZeroLargePartition.lean:31:66: This simp argument is unused:
+  Nat.cast_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.sum_const, Finset.card_range, nsmul_eq_mul, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [21156/21160] Built AbcLFunctions.ResidueEulerLoss (18s)
+✔ [21158/21160] Built AbcLFunctions (16s)
+Build completed successfully (21160 jobs).

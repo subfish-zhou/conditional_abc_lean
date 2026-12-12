@@ -1,0 +1,6 @@
+ℹ [11200/11202] Built DyadicDivisionInertia (5.6s)
+info: DyadicDivisionInertia.lean:52:0: 'AbcLFunctions.freyThreeDivision_wild_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DyadicDivisionInertia.lean:53:0: 'AbcLFunctions.freyThreeDivision_positive_layer_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DyadicDivisionInertia.lean:103:0: 'AbcLFunctions.freyThreeDivision_upper_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DyadicDivisionInertia.lean:104:0: 'AbcLFunctions.freyThreeDivision_herbrand_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (11202 jobs).

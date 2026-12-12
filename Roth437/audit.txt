@@ -1,0 +1,9 @@
+ℹ [11140/11144] Built RationalMultiplaceRoth (2.1s)
+info: RationalMultiplaceRoth.lean:23:0: 'AbcLFunctions.AbcTriple.rationalMultiplaceRoth_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [11142/11144] Built PrimitiveTriples (3.6s)
+info: PrimitiveTriples.lean:458:0: 'AbcLFunctions.AbcTriple.finite_primitive_triples_of_primeSupport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (11144 jobs).

@@ -1,0 +1,310 @@
+Lean 4.36.0, Windows, sequential verification, LEAN_NUM_THREADS=1
+lake env leanchecker --verbose AbcLFunctions.FreyGeometricWatkins
+replaying AbcLFunctions.FreyGeometricWatkins
+exit=0
+lake env leanchecker --verbose AbcLFunctions.RankinWideEquivalence
+replaying AbcLFunctions.RankinWideEquivalence
+exit=0
+lake env leanchecker --verbose AbcLFunctions.FreyGRH
+replaying AbcLFunctions.FreyGRH
+exit=0
+lake env leanchecker --verbose AbcLFunctions.WatkinsNumericalMain
+replaying AbcLFunctions.WatkinsNumericalMain
+exit=0
+lake env leanchecker --verbose AbcLFunctions.ArtinRealizationCounterexample
+replaying AbcLFunctions.ArtinRealizationCounterexample
+exit=0
+lake env leanchecker --verbose AbcLFunctions.FreySymmetricSquareRamification
+replaying AbcLFunctions.FreySymmetricSquareRamification
+exit=0
+lake env leanchecker --verbose AbcLFunctions.PaperCentralPole
+replaying AbcLFunctions.PaperCentralPole
+exit=0
+lake env leanchecker --verbose AbcLFunctions.HalfIntegralComparison
+replaying AbcLFunctions.HalfIntegralComparison
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiPoissonTail
+replaying AbcLFunctions.JacobiPoissonTail
+exit=0
+lake env leanchecker --verbose AbcLFunctions.FreyArtinWatkins
+replaying AbcLFunctions.FreyArtinWatkins
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiGcdReduction
+replaying AbcLFunctions.JacobiGcdReduction
+exit=0
+
+The next checks call the toolchain's replayFromImports with an explicit Lean worker count. The driver imports LeanChecker, initializes the module search path, and invokes replayFromImports on the module named in ABC_REPLAY_MODULE.
+ABC_REPLAY_MODULE=AbcLFunctions.FreyGeometricWatkins ; lake env lean -j 1 -DwarningAsError=true ../remark/ReplayNamedModule.lean
+replaying AbcLFunctions.FreyGeometricWatkins using LeanChecker.replayFromImports
+kernel replay succeeded: AbcLFunctions.FreyGeometricWatkins
+exit=0
+ABC_REPLAY_MODULE=AbcLFunctions.RankinWideEquivalence ; lake env lean -j 1 -DwarningAsError=true ../remark/ReplayNamedModule.lean
+replaying AbcLFunctions.RankinWideEquivalence using LeanChecker.replayFromImports
+kernel replay succeeded: AbcLFunctions.RankinWideEquivalence
+exit=0
+ABC_REPLAY_MODULE=AbcLFunctions.FreyGRH ; lake env lean -j 1 -DwarningAsError=true ../remark/ReplayNamedModule.lean
+replaying AbcLFunctions.FreyGRH using LeanChecker.replayFromImports
+kernel replay succeeded: AbcLFunctions.FreyGRH
+exit=0
+
+Final post-build checks (updated FreyArtinWatkins with good-prime inertia, and FreyGoodTateInertia).
+source SHA256 F89E9FB1764163D448F2F27ADB50A968EFA1968FD0EFB912697E2346A836264A
+olean SHA256 E03CBBF718AF51408FA67875DAEEA36142EFD9CF93B7BC782A949956E863FFFD
+lake env leanchecker --verbose AbcLFunctions.FreyGoodTateInertia
+replaying AbcLFunctions.FreyGoodTateInertia
+exit=0
+source SHA256 5581388E536F8A181F64C38F9207341682AFE3664160BF68422F8DBF03DCD8B8
+olean SHA256 F47AE18A44B5B3B1DC400C424F4D45900EA28AB131D581A2FBECF9AAEBC80729
+lake env leanchecker --verbose AbcLFunctions.FreyArtinWatkins
+replaying AbcLFunctions.FreyArtinWatkins
+exit=0
+
+Verified 12 distinct modules in 13 successful official Windows leanchecker invocations, including the post-build repeat of FreyArtinWatkins. All invocations used one target. Three priority modules were also checked by the same toolchain function with the explicit -j 1 scheduler setting.
+Each replay checks the target module declarations starting from its compiled import environment. In Lean 4.36.0 replay omits unsafe and partial constants by design. This does not replay the entire dependency closure or prove assumptions in theorem signatures.
+The prior multi-target invocation returned Windows status 0xc0000005 (access violation). The toolchain source schedules replay tasks for all selected modules. These successful isolated runs do not establish the specific cause of the prior access violation.
+
+Named module list:
+AbcLFunctions.ArtinRealizationCounterexample
+AbcLFunctions.FreyArtinWatkins
+AbcLFunctions.FreyGeometricWatkins
+AbcLFunctions.FreyGoodTateInertia
+AbcLFunctions.FreyGRH
+AbcLFunctions.FreySymmetricSquareRamification
+AbcLFunctions.HalfIntegralComparison
+AbcLFunctions.JacobiGcdReduction
+AbcLFunctions.JacobiPoissonTail
+AbcLFunctions.PaperCentralPole
+AbcLFunctions.RankinWideEquivalence
+AbcLFunctions.WatkinsNumericalMain
+
+Additional -j 1 driver (save as ../remark/ReplayNamedModule.lean):
+import LeanChecker
+
+open Lean
+
+unsafe def verifyNamedModule : IO Unit := do
+  let some target ← IO.getEnv "ABC_REPLAY_MODULE" | throw (IO.userError "missing ABC_REPLAY_MODULE")
+  initSearchPath (← findSysroot)
+  IO.println s!"replaying {target} using LeanChecker.replayFromImports"
+  replayFromImports target.toName
+  IO.println s!"kernel replay succeeded: {target}"
+
+#eval verifyNamedModule
+lake env leanchecker --verbose AbcLFunctions.FreyTameBound
+error: failed to read file 'c:\Users\Dell\.elan\toolchains\leanprover--lean4---v4.36.0\lib\lean\Init\Grind\Config.olean.private'
+exit=1
+lake env leanchecker --verbose AbcLFunctions.FreyTameBound
+replaying AbcLFunctions.FreyTameBound
+exit=0
+lake env leanchecker --verbose AbcLFunctions.FreyWildInertia
+replaying AbcLFunctions.FreyWildInertia
+exit=0
+lake env leanchecker --verbose AbcLFunctions.FreyOddTameWatkins
+replaying AbcLFunctions.FreyOddTameWatkins
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiParabolicFourier
+replaying AbcLFunctions.JacobiParabolicFourier
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiSieveIteration
+replaying AbcLFunctions.JacobiSieveIteration
+exit=0
+lake env leanchecker --verbose AbcLFunctions.PadicWildInertiaRoots
+replaying AbcLFunctions.PadicWildInertiaRoots
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiParabolicPoisson
+replaying AbcLFunctions.JacobiParabolicPoisson
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiMainCancellation
+replaying AbcLFunctions.JacobiMainCancellation
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiMainCancellation
+replaying AbcLFunctions.JacobiMainCancellation
+exit=0
+lake env leanchecker --verbose AbcLFunctions.FreyUnweightedMoment
+replaying AbcLFunctions.FreyUnweightedMoment
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiMainBilinear
+replaying AbcLFunctions.JacobiMainBilinear
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiMainRectangle
+replaying AbcLFunctions.JacobiMainRectangle
+exit=0
+lake env leanchecker --verbose AbcLFunctions.FreySectorScalarRows
+replaying AbcLFunctions.FreySectorScalarRows
+exit=0
+lake env leanchecker --verbose AbcLFunctions.FreyDyadicDivision
+replaying AbcLFunctions.FreyDyadicDivision
+exit=0
+lake env leanchecker --verbose AbcLFunctions.FreyDyadicRamificationDepth
+replaying AbcLFunctions.FreyDyadicRamificationDepth
+exit=0
+lake env leanchecker --verbose AbcLFunctions.OddCharacterProjection
+replaying AbcLFunctions.OddCharacterProjection
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiLeadingRecursion
+replaying AbcLFunctions.JacobiLeadingRecursion
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiRecursiveErrors
+replaying AbcLFunctions.JacobiRecursiveErrors
+exit=0
+lake env leanchecker --verbose AbcLFunctions.FreyDyadicRamificationDepth
+replaying AbcLFunctions.FreyDyadicRamificationDepth
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiSigmaFive
+replaying AbcLFunctions.JacobiSigmaFive
+exit=0
+lake env leanchecker --verbose AbcLFunctions.FreyTameBound
+replaying AbcLFunctions.FreyTameBound
+exit=0
+lake env leanchecker --verbose AbcLFunctions.FreyDyadicRamificationDepth
+replaying AbcLFunctions.FreyDyadicRamificationDepth
+exit=0
+lake env leanchecker --verbose AbcLFunctions.PrimeAdicTate
+replaying AbcLFunctions.PrimeAdicTate
+exit=0
+lake env leanchecker --verbose AbcLFunctions.PrimeAdicTateGenerators
+replaying AbcLFunctions.PrimeAdicTateGenerators
+exit=0
+lake env leanchecker --verbose AbcLFunctions.FreyDyadicWildGroup
+replaying AbcLFunctions.FreyDyadicWildGroup
+exit=0
+lake env leanchecker --verbose AbcLFunctions.FreyDyadicWildAction
+replaying AbcLFunctions.FreyDyadicWildAction
+exit=0
+lake env leanchecker --verbose AbcLFunctions.FreyDyadicWildTate
+replaying AbcLFunctions.FreyDyadicWildTate
+exit=0
+lake env leanchecker --verbose AbcLFunctions.FreyDyadicWildRestriction
+replaying AbcLFunctions.FreyDyadicWildRestriction
+exit=0
+lake env leanchecker --verbose AbcLFunctions.FreyDyadicImageBound
+replaying AbcLFunctions.FreyDyadicImageBound
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiSigmaFourBox
+replaying AbcLFunctions.JacobiSigmaFourBox
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiCorrectionDivisors
+leanchecker found a problem in AbcLFunctions.JacobiCorrectionDivisors
+replaying AbcLFunctions.JacobiCorrectionDivisors
+uncaught exception: object file 'C:\Users\Dell\Documents\Codex\2026-12-10\c-users-dell-documents-codex-2026-3\work\ABCFormalization\.lake\build\lib\lean\AbcLFunctions\JacobiSigmaFourBox.olean' of module AbcLFunctions.JacobiSigmaFourBox does not exist
+exit=1
+lake env leanchecker --verbose AbcLFunctions.JacobiSigmaFourReindex
+replaying AbcLFunctions.JacobiSigmaFourReindex
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiCorrectionDivisors
+replaying AbcLFunctions.JacobiCorrectionDivisors
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiCorrectionBox
+replaying AbcLFunctions.JacobiCorrectionBox
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiCorrectionWeight
+replaying AbcLFunctions.JacobiCorrectionWeight
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiCorrectionScale
+replaying AbcLFunctions.JacobiCorrectionScale
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiDyadicCorrection
+replaying AbcLFunctions.JacobiDyadicCorrection
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiSigmaFourError
+replaying AbcLFunctions.JacobiSigmaFourError
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiSigmaFourBox
+replaying AbcLFunctions.JacobiSigmaFourBox
+exit=0
+lake env leanchecker --verbose AbcLFunctions.FreyDyadicWildAction
+replaying AbcLFunctions.FreyDyadicWildAction
+exit=0
+lake env leanchecker --verbose AbcLFunctions.DyadicUnramifiedIntersection
+replaying AbcLFunctions.DyadicUnramifiedIntersection
+exit=0
+lake env leanchecker --verbose AbcLFunctions.DyadicRadicalLift
+replaying AbcLFunctions.DyadicRadicalLift
+exit=0
+lake env leanchecker --verbose AbcLFunctions.FreyDyadicLowerSwan
+replaying AbcLFunctions.FreyDyadicLowerSwan
+exit=0
+lake env leanchecker --verbose AbcLFunctions.FreyDyadicWatkinsComparison
+replaying AbcLFunctions.FreyDyadicWatkinsComparison
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiCoprimePoisson
+replaying AbcLFunctions.JacobiCoprimePoisson
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiGcdReduction
+replaying AbcLFunctions.JacobiGcdReduction
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiRepeatedReduction
+replaying AbcLFunctions.JacobiRepeatedReduction
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiSigmaFourEpsilon
+replaying AbcLFunctions.JacobiSigmaFourEpsilon
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiSigmaThreePoisson
+replaying AbcLFunctions.JacobiSigmaThreePoisson
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiSigmaThreeFrequency
+replaying AbcLFunctions.JacobiSigmaThreeFrequency
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiSigmaThreeTail
+replaying AbcLFunctions.JacobiSigmaThreeTail
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiSigmaThreeTruncation
+replaying AbcLFunctions.JacobiSigmaThreeTruncation
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiSigmaThreeParabolic
+replaying AbcLFunctions.JacobiSigmaThreeParabolic
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiSigmaThreeLow
+replaying AbcLFunctions.JacobiSigmaThreeLow
+exit=0
+lake env leanchecker --verbose AbcLFunctions.JacobiSigmaThreeDyadic
+replaying AbcLFunctions.JacobiSigmaThreeDyadic
+exit=0
+lake env leanchecker --verbose AbcLFunctions.KodairaTwistRepresentative
+replaying AbcLFunctions.KodairaTwistRepresentative
+exit=0
+lake env leanchecker --verbose AbcLFunctions.MartinWatkinsEuler
+replaying AbcLFunctions.MartinWatkinsEuler
+exit=0
+lake env leanchecker --verbose AbcLFunctions.WatkinsSmallEulerFactors
+replaying AbcLFunctions.WatkinsSmallEulerFactors
+exit=0
+lake env leanchecker --verbose AbcLFunctions.FreyWatkinsTable
+replaying AbcLFunctions.FreyWatkinsTable
+exit=0
+lake env leanchecker --verbose PaperLib.NumberTheory.ModularForms.HalfIntegral.Basic
+replaying PaperLib.NumberTheory.ModularForms.HalfIntegral.Basic
+exit=0
+lake env leanchecker --verbose AbcLFunctions.HalfIntegralCuspRankin
+replaying AbcLFunctions.HalfIntegralCuspRankin
+exit=0
+lake env leanchecker --verbose OAI.NumberTheory.Ostmann.QuadraticSieveHeathBrown
+replaying OAI.NumberTheory.Ostmann.QuadraticSieveHeathBrown
+exit=0
+lake env leanchecker --verbose AbcLFunctions.FreyHeathBrownVerified
+replaying AbcLFunctions.FreyHeathBrownVerified
+exit=0
+lake env leanchecker --verbose AbcLFunctions.KodairaTwistEuler
+replaying AbcLFunctions.KodairaTwistEuler
+exit=0
+lake env leanchecker --verbose AbcLFunctions.KodairaTwistRepresentative
+replaying AbcLFunctions.KodairaTwistRepresentative
+exit=0
+lake env leanchecker --verbose AbcLFunctions.MartinWatkinsEuler
+replaying AbcLFunctions.MartinWatkinsEuler
+exit=0
+lake env leanchecker --verbose AbcLFunctions.KodairaTwistEuler
+replaying AbcLFunctions.KodairaTwistEuler
+exit=0
+lake env leanchecker --verbose AbcLFunctions.KodairaTwistResidue
+replaying AbcLFunctions.KodairaTwistResidue
+exit=0
+lake env leanchecker --verbose AbcLFunctions.RankinSquareMean
+replaying AbcLFunctions.RankinSquareMean
+exit=0
+Lean 4.36.0, exact conductor level comparison
+lake env leanexport AbcLFunctions.ModularLevelRecovery -- AbcLFunctions.rationalLFunction_prime_square AbcLFunctions.newform_primePower_recurrence AbcLFunctions.newform_coeff_eq_of_prime_support AbcLFunctions.newform_primeCoefficient_zero_of_sq_dvd AbcLFunctions.newform_prime_dvd_level_iff AbcLFunctions.newform_coeff_eq_of_prime_square_matching AbcLFunctions.rationalLFunction_prime_ne_zero_of_factorization_one AbcLFunctions.newform_prime_sq_dvd_level_iff AbcLFunctions.newform_level_factorization_min_two AbcLFunctions.newform_level_factorization_eq_of_le_one AbcLFunctions.newform_frey_level_factorization_odd AbcLFunctions.newform_level_eq_of_squarefree_conductor AbcLFunctions.semistableModel_level_eq_algorithmicConductor AbcLFunctions.newform_level_factorization_eq_of_dvd_of_le_two AbcLFunctions.newform_level_factorization_eq_above_three_of_dvd AbcLFunctions.newform_level_eq_of_dvd_of_wild_exponents AbcLFunctions.conductorLevelModularity_of_dvd_of_wild_exponents
+17 audited declarations, 746857280 exported bytes, SHA-256 aa33f93002797fe6d54e878733272fe188b3cf133f67b8fef98907ad0f6877d5
+lake env leanchecker --from-export <export>
+Lean default kernel accepts the solution
+exit=0

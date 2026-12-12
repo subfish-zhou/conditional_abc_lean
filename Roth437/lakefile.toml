@@ -1,0 +1,35 @@
+name = "abc_roth_verification"
+defaultTargets = ["PrimitiveTriples"]
+allowNonModules = true
+
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti.git"
+rev = "7b3756870dafe2595ad49afcfcfc998c7cd47c2f"
+
+[[lean_lib]]
+name = "RationalMultiplaceRoth"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "PrimitiveTriples"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "RemarkSources"
+srcDir = ".lake/remark-sources"
+roots = ["AbcLFunctions", "FreyTateBridge", "ProjectRidout"]
+globs = ["AbcLFunctions.+", "FreyTateBridge", "ProjectRidout"]
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "IntegratedRemark"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "TateInertia"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "DyadicDivisionInertia"
+leanOptions = { warningAsError = true }

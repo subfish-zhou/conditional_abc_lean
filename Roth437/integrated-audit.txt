@@ -1,0 +1,8 @@
+ℹ [12947/12949] Built IntegratedRemark (6.1s)
+info: IntegratedRemark.lean:43:0: 'AbcLFunctions.finite_frey_triples_of_bounded_algorithmicConductor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: IntegratedRemark.lean:44:0: 'AbcLFunctions.remark42_abc_of_average_sha_algorithmicConductor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (12949 jobs).

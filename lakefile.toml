@@ -1,0 +1,82 @@
+name = "abcLFunctions"
+version = "0.1.0"
+defaultTargets = ["AbcLFunctions"]
+allowNonModules = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "AbcLFunctions"
+
+[[lean_lib]]
+name = "PNTZetaBounds"
+srcDir = "reuse/pnt"
+globs = ["PrimeNumberTheoremAnd.+"]
+
+[[lean_lib]]
+name = "TauCeti"
+srcDir = "reuse/TauCeti"
+globs = ["TauCeti.+"]
+
+[[lean_lib]]
+name = "TateBridges"
+srcDir = "reuse"
+roots = ["FreyTateBridge", "CanonicalReductionBridge"]
+globs = ["FreyTateBridge", "CanonicalReductionBridge"]
+
+[[lean_lib]]
+name = "SeveralComplexVariables"
+srcDir = "reuse/lean-SCV"
+roots = ["SeveralComplexVariables", "ComplexAnalysis", "ToMathlib"]
+globs = ["SeveralComplexVariables.+", "ComplexAnalysis.+", "ToMathlib.+"]
+
+[[lean_lib]]
+name = "BochnerBridge"
+srcDir = "reuse"
+
+[[lean_lib]]
+name = "QuadraticGaussSums"
+srcDir = "reuse/real-dirichlet-dbn-gauss"
+roots = ["GaussSupport", "GenChi4", "GaussQuad", "GaussPrime", "GaussCRT", "GaussPow", "GaussTwo", "GaussSign"]
+
+[[lean_lib]]
+name = "JacobiBridges"
+srcDir = "reuse"
+roots = ["CoprimeDirichletProduct", "JacobiSquareClasses", "SquarefreeJacobiChar", "DirichletGaussBridge", "SquareClassGroup", "PrimitiveJacobiTwist", "JacobiReflectionMatrix"]
+
+[[lean_lib]]
+name = "ModularLFunctions"
+srcDir = "reuse/TauCetiLFunction"
+globs = [
+  "TauCeti.NumberTheory.ModularForms.+", "TauCeti.NumberTheory.LSeries.EntireExtension",
+  "TauCeti.NumberTheory.HeckeRing.GLn.Basic", "TauCeti.Analysis.Complex.UpperHalfPlane.+",
+  "TauCeti.Algebra.Group.Subgroup.Map", "TauCeti.Algebra.Module.Equiv.Basic",
+  "TauCeti.Analysis.Asymptotics.MvPolynomial", "TauCeti.Data.Nat.GCD", "TauCeti.Data.ZMod.Units",
+  "TauCeti.GroupTheory.Index.Basic", "TauCeti.LinearAlgebra.Eigenspace.Separation",
+  "TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DoubleCoset",
+  "TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic",
+]
+
+[[lean_lib]]
+name = "EllipticTwistBridges"
+srcDir = "reuse"
+roots = ["ModularLBridge", "EllipticTwistGrowthBridge"]
+
+[[lean_lib]]
+name = "WatkinsHadamard"
+srcDir = "reuse"
+globs = ["ConditionalGoldbach.Proofs.+"]
+
+[[lean_lib]]
+name = "OstmannQuadraticSieve"
+srcDir = "reuse/ostmann"
+globs = ["OAI.+"]
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "HalfIntegralForms"
+srcDir = "reuse/half-integral"
+roots = ["PaperLib.NumberTheory.ModularForms.HalfIntegral.Basic", "TauCeti.NumberTheory.LegendreSymbol.KroneckerSymbol"]

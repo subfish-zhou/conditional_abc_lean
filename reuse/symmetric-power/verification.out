@@ -1,0 +1,81 @@
+Checked 3829 upstream declarations; 1369 have a separate name.
+AbcLFunctions.TateLevelFrickeForms.residue_lower_squarefree (F : TateLevelFrickeForms) {δ : ℝ} (hδ : 0 < δ) :
+  ∃ c,
+    0 < c ∧
+      ∀ (E : RationalCurve),
+        Squarefree (curveAlgorithmicConductor E) →
+          c * ↑(curveAlgorithmicConductor E) ^ (-δ) ≤ F.incompleteAdjointResidue E
+'AbcLFunctions.TateLevelFrickeForms.residue_lower_squarefree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperLibPinned._private.PaperLib.NumberTheory.ModularForms.SymmetricPowerAutomorphy.0.PaperLib.ModularForm.newform_symmPower_automorphy.megatheoremAx,
+ PaperLibPinned._private.PaperLib.NumberTheory.ModularityLifting.HilbertEllipticModularity.0.PaperLib.HilbertModular.exists_finset_j_not_isStronglyHilbertModular_of_isTotallyReal.megatheoremAx]
+AbcLFunctions.TateLevelFrickeForms.residue_lower_squarefree_iStarZeroTwist (F : TateLevelFrickeForms) {δ : ℝ}
+  (hδ : 0 < δ) :
+  ∃ c,
+    0 < c ∧
+      ∀ (E : RationalCurve),
+        Squarefree (curveAlgorithmicConductor (twistAt E ↑(iStarZeroTwist E))) →
+          c * ↑(curveAlgorithmicConductor E) ^ (-δ) ≤ F.incompleteAdjointResidue E
+'AbcLFunctions.TateLevelFrickeForms.residue_lower_squarefree_iStarZeroTwist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperLibPinned._private.PaperLib.NumberTheory.ModularForms.SymmetricPowerAutomorphy.0.PaperLib.ModularForm.newform_symmPower_automorphy.megatheoremAx,
+ PaperLibPinned._private.PaperLib.NumberTheory.ModularityLifting.HilbertEllipticModularity.0.PaperLib.HilbertModular.exists_finset_j_not_isStronglyHilbertModular_of_isTotallyReal.megatheoremAx]
+AbcLFunctions.TateLevelFrickeForms.residue_lower_with_squarefree_conductor_twist (F : TateLevelFrickeForms) {δ : ℝ}
+  (hδ : 0 < δ) :
+  ∃ c,
+    0 < c ∧
+      ∀ (E : RationalCurve),
+        (∃ d, d ≠ 0 ∧ Squarefree d.natAbs ∧ Squarefree (curveAlgorithmicConductor (twistAt E d))) →
+          c * ↑(curveAlgorithmicConductor E) ^ (-δ) ≤ F.incompleteAdjointResidue E
+'AbcLFunctions.TateLevelFrickeForms.residue_lower_with_squarefree_conductor_twist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperLibPinned._private.PaperLib.NumberTheory.ModularForms.SymmetricPowerAutomorphy.0.PaperLib.ModularForm.newform_symmPower_automorphy.megatheoremAx,
+ PaperLibPinned._private.PaperLib.NumberTheory.ModularityLifting.HilbertEllipticModularity.0.PaperLib.HilbertModular.exists_finset_j_not_isStronglyHilbertModular_of_isTotallyReal.megatheoremAx]
+AbcLFunctions.TateLevelFrickeForms.residue_lower_frey_of_sixteen_dvd (F : TateLevelFrickeForms) {δ : ℝ} (hδ : 0 < δ) :
+  ∃ c,
+    0 < c ∧
+      ∀ (t : AbcTriple),
+        16 ∣ t.a * t.b * t.c →
+          c * ↑(curveAlgorithmicConductor (freyCurve t)) ^ (-δ) ≤ F.incompleteAdjointResidue (freyCurve t)
+'AbcLFunctions.TateLevelFrickeForms.residue_lower_frey_of_sixteen_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperLibPinned._private.PaperLib.NumberTheory.ModularForms.SymmetricPowerAutomorphy.0.PaperLib.ModularForm.newform_symmPower_automorphy.megatheoremAx,
+ PaperLibPinned._private.PaperLib.NumberTheory.ModularityLifting.HilbertEllipticModularity.0.PaperLib.HilbertModular.exists_finset_j_not_isStronglyHilbertModular_of_isTotallyReal.megatheoremAx]
+AbcLFunctions.TateLevelFrickeForms.theorem1_3_via_squarefree_twists (F : TateLevelFrickeForms) (hBSD : F.Hypothesis11)
+  (hLin : Hypothesis12 F.paperDoubleDirichlet) : AbcConjecture
+'AbcLFunctions.TateLevelFrickeForms.theorem1_3_via_squarefree_twists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperLibPinned._private.PaperLib.NumberTheory.ModularForms.SymmetricPowerAutomorphy.0.PaperLib.ModularForm.newform_symmPower_automorphy.megatheoremAx,
+ PaperLibPinned._private.PaperLib.NumberTheory.ModularityLifting.HilbertEllipticModularity.0.PaperLib.HilbertModular.exists_finset_j_not_isStronglyHilbertModular_of_isTotallyReal.megatheoremAx]
+AbcLFunctions.TateLevelFrickeForms.residue_lower_with_squarefree_conductor_twist_of_modularity
+  (F : TateLevelFrickeForms) (M : ConductorLevelModularity) {δ : ℝ} (hδ : 0 < δ) :
+  ∃ c,
+    0 < c ∧
+      ∀ (E : RationalCurve),
+        (∃ d, d ≠ 0 ∧ Squarefree d.natAbs ∧ Squarefree (curveAlgorithmicConductor (twistAt E d))) →
+          c * ↑(curveAlgorithmicConductor E) ^ (-δ) ≤ F.incompleteAdjointResidue E
+'AbcLFunctions.TateLevelFrickeForms.residue_lower_with_squarefree_conductor_twist_of_modularity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperLibPinned._private.PaperLib.NumberTheory.ModularForms.SymmetricPowerAutomorphy.0.PaperLib.ModularForm.newform_symmPower_automorphy.megatheoremAx]
+AbcLFunctions.TateLevelFrickeForms.theorem1_3_of_exact_modularity (M : ConductorLevelModularity) :
+  have F := ofConductorLevelModularity M;
+  F.Hypothesis11 → Hypothesis12 F.paperDoubleDirichlet → AbcConjecture
+'AbcLFunctions.TateLevelFrickeForms.theorem1_3_of_exact_modularity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperLibPinned._private.PaperLib.NumberTheory.ModularForms.SymmetricPowerAutomorphy.0.PaperLib.ModularForm.newform_symmPower_automorphy.megatheoremAx]
+AbcLFunctions.TateLevelFrickeForms.paper_theorem1_3_from_hypotheses (hBSD : squarefreeArgumentForms.Hypothesis11)
+  (hLin : Hypothesis12 squarefreeArgumentForms.paperDoubleDirichlet) : AbcConjecture
+'AbcLFunctions.TateLevelFrickeForms.paper_theorem1_3_from_hypotheses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperLibPinned._private.PaperLib.NumberTheory.ModularForms.SymmetricPowerAutomorphy.0.PaperLib.ModularForm.newform_symmPower_automorphy.megatheoremAx,
+ PaperLibPinned._private.PaperLib.NumberTheory.ModularityLifting.HilbertEllipticModularity.0.PaperLib.HilbertModular.exists_finset_j_not_isStronglyHilbertModular_of_isTotallyReal.megatheoremAx]
+replaying SquarefreeResidue
+Lean default kernel accepts the solution
