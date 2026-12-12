@@ -308,3 +308,9 @@ lake env leanexport AbcLFunctions.ModularLevelRecovery -- AbcLFunctions.rational
 lake env leanchecker --from-export <export>
 Lean default kernel accepts the solution
 exit=0
+
+lake env leanexport AbcLFunctions.ModularResidualAttachment -- AbcLFunctions.eq_intCast_of_frequently_residualCoefficientEq AbcLFunctions.exists_newform_of_residual_coefficients AbcLFunctions.conductorLevelModularity_of_residual_coefficients
+735853494 bytes; SHA256 8b159a2a2161d6f30faebc66362b2d25ef6cf89f8461125013ce66f054c0a000
+lake env leanchecker --from-export residual-export.ndjson
+Lean default kernel accepts the solution
+exit=0

@@ -1,5 +1,9 @@
 import AbcLFunctions.ActualColumnAssembly
 import AbcLFunctions.ModularLevelRecovery
+import AbcLFunctions.ModularResidualDescent
+import AbcLFunctions.ModularModelTrace
+import AbcLFunctions.ModularSteinbergSign
+import AbcLFunctions.ModularMinimalModel
 import AbcLFunctions.ActualDirichletResidue
 import AbcLFunctions.AdjointConductor
 import AbcLFunctions.ArtinTwist

@@ -12,6 +12,18 @@
 
 论文为 Li、Liu、Zhai 的 *L-functions and the abc conjecture*，PDF 标注日期为 2026-12-08。原件的 SHA-256 为 `5682034440a45ecbed9cb381e6ae877bc5edf448dd9321093bdd61ee36f4c492`。本次从指定目录的工程及 12 月 10 日同工程的续作出发，修复了此前未通过构建的 Frey 主入口，并把新增证明纳入默认构建。
 
+## 引理 3.3 的留数下界（2026-12-12）
+
+记 $N=N_E$，$S=\{p:p\mid 2N\}$，$L_2=L^S(\cdot,\mathrm{Sym}^2E)$。以下结论均使用实际精确级模形式附着 `F : TateLevelFrickeForms`。引理要求对所有 $\delta>0$ 和所有有理椭圆曲线同时证明 $\kappa_E\ge c_\delta N^{-\delta}$，其中 $c_\delta>0$ 与曲线无关。
+
+- **任意曲线，含 CM。** 已证明 $L_2(1)\ge c/N^{36/5}$ 和 $\kappa_E\ge c/[N^{36/5}(1+\omega(2N))]$。在 $\Re s=-3/4$，平滑和的误差为 $O(N^{18}X^{-3/4})$。奇平方贡献 $\gg\sqrt X$，取 $X\asymp N^{72/5}$ 得到上述结果。[幂次估计](AbcLFunctions/IncompleteResiduePower.lean) · [实际留数](AbcLFunctions/ResidueEulerLoss.lean)
+
+写 $T=4+\log N$、$D=1+\omega(2N)$。存在对所有曲线共同的 $K\ge1,c>0$。若 $\kappa_E<c/(DT^5)$，则 $L^S(s,\mathrm{Sym}^2E)$ 在 $[1-1/(KT^5),1)$ 有实单零点 $\beta$，它是同半径复闭圆盘里的唯一零点，且 $(1-\beta)/(8D)\le\kappa_E\le KT^4(1-\beta)$。一般级曲线上仍须排除过于接近 $1$ 的这个例外零点。[定理与证明](AbcLFunctions/AdjointExceptionalZero.lean)
+- **固定 $j$ 的族。** 对任意预先指定的有限集 $J\subset\mathbb Q\setminus\{0,1728\}$ 和所有 $\delta>0$，已证明对 $j(E)\in J$ 的全部曲线存在共同的 $c(J,\delta)>0$。平方自由二次扭曲在共同的好素数处保持迹的平方。这个族允许导子无界。[固定 $j$ 证明](AbcLFunctions/FixedJResidue.lean)
+- **小指数的一条解析归约。** 令 $T=4+\log N$，在 $|s-1|\le 1/(2T)$ 上已证明 $|L_2(s)-L_2(1)|\le CT^4|s-1|$。令 $L_4$ 为实际曲线删去 $S$ 后的四次对称幂欧拉积。在 $x>1$ 有 $1\le |\zeta(x)|^2|L_2(x)|^3|L_4(x)|$。对给定曲线族，若每个 $\eta>0$ 都有一致估计 $|L_4(1+N^{-\eta})|\le D_\eta N^{\eta/2}$，则该族满足引理的全部指数。该四次幂上界仍是定理前提。另一条已验证的归约只需直接对 $L_2$ 证明统一的实零点分离。[邻域估计](AbcLFunctions/IncompleteAdjointAtOne.lean) · [四次对称幂的条件与结论](AbcLFunctions/IncompleteFourthMoment.lean) · [实零点归约](AbcLFunctions/IncompleteAdjointWatkins.lean)
+
+一般曲线的 $0<\delta\le 36/5$ 尚缺证明。Watkins 引理 3.4 给出大对称平方导子时覆盖 CM 的完整 $L$ 值下界，并另行处理 CM 的分解。Tau Ceti 已形式化从对称幂解析性与非零性推出 Sato–Tate 的步骤，该定理显式要求给出这些解析性质。PaperLib 的 Hecke 特征延拓涉及数域上的一维特征，其与这里特殊 $j$ 曲线的实际欧拉因子仍需识别。[Watkins](https://arxiv.org/abs/math/0408126) · [Tau Ceti 源码](https://github.com/TauCetiProject/TauCeti/blob/main/TauCeti/NumberTheory/SatoTate/SymPowerLFunction.lean) · [PaperLib 源码](https://github.com/google-deepmind/formal-papers/blob/7308d778fb017668cbed66cd6ebb2cd693f6d181/PaperLib/NumberTheory/ClassFieldHecke/HeckeAnalytic/HeckeCharacterL.lean)
+
 ## 以原始 TeX 为准的核验（2026-12-11）
 
 **全文尚未通过。** 定理 1.3 要从论文的假设 1.1、1.2 推出 abc。Lean 可以从它们和下表列明的额外输入推出同一个结论。用户提供的 `LiLiuZhai ABC.tex` 的 SHA-256 为 `4eb8294607dd0a1e2820a1ae3476e0139bbee886b769f186ae3fcee432f9b28b`。
@@ -27,6 +39,8 @@
 | 备注 4.2 | 对任何 B，Tate 导子小于 B 的 Frey 本原正整数三元组构成有限集。已把多处 Roth 定理、有理数高度和本工程的实际导子接到 `remark42_abc_of_average_sha_algorithmicConductor`。 | 此结论在单独的 Lean 4.37.0-rc1 工程中验证。平均 Sha 等备注自身的解析和算术输入见定理签名。[入口](Roth437/IntegratedRemark.lean) · [构建记录](Roth437/integrated-audit.txt) |
 
 ### 精确导子级的模性（2026-12-12）
+
+一般有理椭圆曲线的无额外公理证明仍缺。Lean 已验证任意有理变量变换保持完整椭圆 $L$ 级数，故只须在全局极小整数方程上构造附着。给定固定环境级 $N$ 上无界多个剩余特征的归一化本征形式，能抽取一个平凡特征的特征零新形式，级 $M$ 整除 $N$，并保留指定的级外素数系数。在 $p\parallel M$ 且 $p\parallel N_E$ 处，若实际椭圆符号是模形式 Frobenius 多项式的一个根，则在 $2(p+1)$ 非零的剩余特征中一次比较即可确定特征零符号。一般曲线的剩余形式存在性、精确级和这个局部 Frobenius 条件仍须证明。[极小模型](AbcLFunctions/ModularMinimalModel.lean) · [模型点数](AbcLFunctions/ModularModelTrace.lean) · [除数级新形式](AbcLFunctions/ModularResidualDescent.lean) · [局部符号](AbcLFunctions/ModularSteinbergSign.lean)
 
 设 $f$ 是某个正级 $M$ 的平凡特征权二正规化新形式，$N_E$ 为 Tate 算法导子的范数。在素数 $p$ 处，若 $a_p(f),a_{p^2}(f)$ 分别等于曲线的相应系数，则 Lean 已证明
 
